@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T05:16:06.314968+00:00",
+  "checked_at": "2026-12-04T05:31:45.296681+00:00",
   "checked_display": "4. prosince 2026",
   "jobs": [
     {
@@ -143,56 +143,6 @@
       "why": "Může být zajímavá, ale před reakcí zvažte: brigáda nebo kratší úvazek.",
       "description": "iZUŠ | Portál práce v základních uměleckých školách Omlouváme se za chybné načtení aplikace. Pro správné načtení stikněte klávesy ctrl + f5 nebo klikněte zde: Přepnout na standardní zobrazení Nápověda Skočit na obsah Skočit na menu iZUŠ - informační systém pro ZUŠ Přihlášení Uživatelské jméno: Heslo: Pozor, klávesa Caps Lock je zapnutá, píšete velkými písmeny. Přihlásit ? Nápověda Portál práce v základních uměleckých školách Nápověda WikiZUŠ Slovensky Česky Nabídky práce v ZUŠ Poptávky práce v ZUŠ Detail nabídky práce Pracovní pozice Učitel: Sólový zpěv Zaměstnavatel Základní umělecká škola Folklorika, s.r.o. Adresa: Tř. Maršála Malinovského 884, 686 01 Uherské Hradiště Telefon: 606 036 645 E-mail: stanek(zavináč)zusfolklorika(tečka)cz Termín podání Přihlášky k výběrovému řízení neděle 31. 1. 2027 (za 1 měsíc) Velikosti úvazku 0,217 Datum nástupu ihned Poznámky Naše Základní umělecká ško",
       "url": "https://www.izus.cz/portal_prace/?id_nabidky_prace=1255"
-    },
-    {
-      "id": "fae891b061f16b",
-      "category": "admin",
-      "location": "near",
-      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy * Více info ZDE",
-      "company": "viz inzerát",
-      "place": "Babice a okolí",
-      "employment": "Brigáda / DPP nebo DPČ",
-      "salary": "neuvedeno",
-      "date": "ověřeno dnes",
-      "source": "dobraprace.cz",
-      "tags": [
-        [
-          "Archivace a evidence",
-          ""
-        ],
-        [
-          "Ke zvážení",
-          "warn"
-        ]
-      ],
-      "why": "Může být zajímavá, ale před reakcí zvažte: angličtina; brigáda nebo kratší úvazek.",
-      "description": "Brigáda v muzeu v centru Prahy Buď tím, kdo návštěvníkům otevře dveře za poznáním! Víš, co udělá návštěvu muzea ještě příjemnější? Milé přivítání a někdo, kdo ochotně poradí. Právě takového člověka hledáme! Baví tě komunikace s lidmi, domluvíš se anglicky a láká tě práce v zajímavém prostředí přímo v centru Prahy? Budeš pomáhat návštěvníkům z Česka i celého světa a využiješ angličtinu v praxi. {'@type': 'Place', 'address': {'@type': 'PostalAddress', 'addressCountry': 'CS', 'addressLocality': 'Říčany okres Praha-východ', 'addressRegion': 'Středočeský kraj'}}",
-      "url": "https://www.dobraprace.cz/2033488-brigada-v-muzeu-v-centru-prahy.html"
-    },
-    {
-      "id": "560790a3620c93",
-      "category": "admin",
-      "location": "prague",
-      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy + Více info ZDE",
-      "company": "viz inzerát",
-      "place": "Praha",
-      "employment": "Brigáda / DPP nebo DPČ",
-      "salary": "neuvedeno",
-      "date": "ověřeno dnes",
-      "source": "dobraprace.cz",
-      "tags": [
-        [
-          "Archivace a evidence",
-          ""
-        ],
-        [
-          "Ke zvážení",
-          "warn"
-        ]
-      ],
-      "why": "Může být zajímavá, ale před reakcí zvažte: angličtina; brigáda nebo kratší úvazek.",
-      "description": "Brigáda v muzeu v centru Prahy Buď tím, kdo návštěvníkům otevře dveře za poznáním! Víš, co udělá návštěvu muzea ještě příjemnější? Milé přivítání a někdo, kdo ochotně poradí. Právě takového člověka hledáme! Baví tě komunikace s lidmi, domluvíš se anglicky a láká tě práce v zajímavém prostředí přímo v centru Prahy? Budeš pomáhat návštěvníkům z Česka i celého světa a využiješ angličtinu v praxi. {'@type': 'Place', 'address': {'@type': 'PostalAddress', 'addressCountry': 'CS', 'addressLocality': 'Praha', 'addressRegion': 'Praha'}}",
-      "url": "https://www.dobraprace.cz/2025658-specialista-pro-komunikaci-s-navstevniky-muzea-praha-1.html"
     }
   ]
 }
