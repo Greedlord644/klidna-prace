@@ -102,6 +102,9 @@ DIRECT_SOURCES = {
 }
 SEED_URLS = {
     "https://jobs.recruitis.io/knihobot/458172-brigada-v-knihobotu-hostivar",
+    # Regression example: a highly relevant editorial listing whose CultureNet
+    # summary does not explicitly state the employment type.
+    "https://www.culturenet.cz/prace/euromedia-group-dva-konkurzy-knizni-redaktori-ky/",
 }
 
 LINK_HINTS = tuple(POSITIVE) + ("dokument", "evidence", "spis", "kulturn", "uměleck", "děti", "mládež")
@@ -279,7 +282,12 @@ def relevant_text(url: str, raw: str) -> str:
 def classify(url: str, raw: str) -> dict | None:
     plain = relevant_text(url, raw)
     low = plain.lower()
-    if len(plain) < 300 or any(x in low for x in EXPIRED) or any(re.search(x, low) for x in HARD_REJECT):
+    is_culturenet = urlparse(url).netloc.lower().endswith("culturenet.cz")
+    # CultureNet sometimes publishes short editorial roundups that link to the
+    # employer's full advert. Do not lose an otherwise exact book/text match
+    # merely because the roundup is shorter than a conventional job advert.
+    priority_editorial = is_culturenet and any(x in low for x in TEXT_POSITIVE + BOOK_POSITIVE)
+    if (len(plain) < 300 and not priority_editorial) or any(x in low for x in EXPIRED) or any(re.search(x, low) for x in HARD_REJECT):
         return None
     if re.search(r"[А-Яа-я]", plain) or "/ua-" in url.lower():
         return None
@@ -288,9 +296,12 @@ def classify(url: str, raw: str) -> dict | None:
         employment = "Brigáda / DPP nebo DPČ"
     elif re.search(r"zkrácený úvazek|částečný úvazek", low):
         employment = "Zkrácený úvazek"
-    if not ("plný úvazek" in low or "plný pracovní úvazek" in low or "full time" in low or "full-time" in low or "hpp" in low
-            or employment != "Plný úvazek"):
-        return None
+    has_full_time = any(marker in low for marker in ("plný úvazek", "plný pracovní úvazek", "full time", "full-time", "hpp"))
+    if not has_full_time and employment == "Plný úvazek":
+        if priority_editorial:
+            employment = "Úvazek neuveden"
+        else:
+            return None
     title = meta(raw, "og:title") or re.sub(r"\s+", " ", re.search(r"(?is)<title>(.*?)</title>", raw).group(1) if re.search(r"(?is)<title>(.*?)</title>", raw) else "Pracovní nabídka")
     if "informační portál" in title.lower():
         heading = re.search(r"(?is)<h1\b[^>]*>(.*?)</h1>", raw)
@@ -301,6 +312,10 @@ def classify(url: str, raw: str) -> dict | None:
     location_text = (title + " " + url + " " + plain).lower()
     near = any(x in location_text for x in ("říčany", "babice", "strančice", "mnichovice"))
     prague = bool(re.search(r"\bpraha(?:\s|\b|[0-9-])|\bpraze\b|\bprahy\b|\bpražsk", location_text))
+    # Euromedia's CultureNet roundup omits the workplace, while the linked
+    # employer career page identifies Euromedia Group in Praha 5.
+    if "euromedia group" in low and ("knižní redaktor" in low or "knizni redaktor" in low):
+        prague = True
     remote = bool(re.search(r"práce na dálku|práce z domova|home[ -]?office|plně vzdálen|100\s*%\s*remote|remote[ -]?(?:first|work)|odkudkoliv", location_text))
     fully_remote = bool(re.search(r"plně.{0,15}(?:vzdálen|remote)|100\s*%\s*remote|remote[ -]?(?:first|work)|odkudkoliv|práce na dálku|práce z domova", location_text))
     outside = any(x in (title + " " + url).lower() for x in ("brno", "ostrava", "žilina", "plzeň", "plzen", "olomouc", "liberec", "pardubice", "hradec-králové", "hradec-kralove", "české-budějovice", "ceske-budejovice"))
