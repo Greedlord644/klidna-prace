@@ -1,7 +1,49 @@
 {
-  "checked_at": "2026-12-07T12:46:19.429359+00:00",
+  "checked_at": "2026-12-07T13:01:30.916309+00:00",
   "checked_display": "7. prosince 2026",
   "jobs": [
+    {
+      "id": "6b17412687f523",
+      "category": "text",
+      "location": "prague",
+      "title": "Euromedia Group - dva konkurzy (knižní redaktoři/ky)",
+      "company": "viz inzerát",
+      "place": "Praha",
+      "employment": "Úvazek neuveden",
+      "salary": "neuvedeno",
+      "date": "publikováno 27. 11. 2026",
+      "source": "culturenet.cz",
+      "tags": [
+        [
+          "Psaní, redakce a korektury",
+          ""
+        ]
+      ],
+      "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
+      "description": "Euromedia Group (EMG) je největším hráčem na českém knižním trhu. Aktuálěn hledá dva knižní redaktory/ky. Sdílet Podrobnosti knižní redaktor/ka pro překladovou beletrii : milujete příběhy, které čtenáře nepustí – od romancí přes společenské romány a fantasy až po thrillery? Chcete se podílet na přípravě knih, které osloví široké čtenářské publikum? knižní redaktor/ka pro původní českou tvorbu : rádi objevujete nové české hlasy a víte, co všechno je potřeba, aby se z dobrého rukopisu stala úspěšná kniha? Chcete stát u zrodu titulů českých autorů – od čtivé beletrie po populárně naučnou literaturu? Nástup ihned nebo dle dohody. Sdílet Zdroj https://www.euromedia.cz/ Všechny Práce",
+      "url": "https://www.culturenet.cz/prace/euromedia-group-dva-konkurzy-knizni-redaktori-ky/"
+    },
+    {
+      "id": "d58e28fd8f91ce",
+      "category": "text",
+      "location": "prague",
+      "title": "Městská knihovna v Praze - konkurz (admin. pracovník/ce Kulturního a vzdělávacího centra)",
+      "company": "viz inzerát",
+      "place": "Praha",
+      "employment": "Úvazek neuveden",
+      "salary": "neuvedeno",
+      "date": "publikováno 3. 12. 2026",
+      "source": "culturenet.cz",
+      "tags": [
+        [
+          "Knihy a text",
+          ""
+        ]
+      ],
+      "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
+      "description": "Kulturní a vzdělávací centrum (KVC) je oddělení, které v rámci sítě MKP organizuje a pořádá kulturní akce pro veřejnost. Programy se konají většinou v našich sálech v Ústřední knihovně na Mariánském náměstí a na pobočce Petřiny. Sdílet KVC zajišťuje vše, od prvotního jednání s performery, přes produkci až po technické zajištění. Do tohoto oddělení hledáme novou posilu na administrativní pozici. Nástup: leden nebo únor 2027. Úvazek: poloviční (20 hodin týdně). Jedná se o pracovní poměr na jeden rok s možností prodloužení. Podrobnosti Sdílet Zdroj https://mlp.jobs.cz/ Všechny Práce",
+      "url": "https://www.culturenet.cz/prace/mestska-knihovna-v-praze-konkurz-admin-pracovnik-ce-kulturniho-a-vzdelavaciho-centra/"
+    },
     {
       "id": "1ac4ee2abe4475",
       "category": "text",
@@ -127,7 +169,7 @@
       "id": "560790a3620c93",
       "category": "admin",
       "location": "prague",
-      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy",
+      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy * Informace ZDE",
       "company": "viz inzerát",
       "place": "Praha",
       "employment": "Brigáda / DPP nebo DPČ",
