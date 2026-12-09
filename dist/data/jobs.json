@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T08:31:16.180273+00:00",
+  "checked_at": "2026-12-09T08:45:57.709062+00:00",
   "checked_display": "9. prosince 2026",
   "jobs": [
     {
@@ -22,6 +22,27 @@
       "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
       "description": "Euromedia Group (EMG) je největším hráčem na českém knižním trhu. Aktuálěn hledá dva knižní redaktory/ky. Sdílet Podrobnosti knižní redaktor/ka pro překladovou beletrii : milujete příběhy, které čtenáře nepustí – od romancí přes společenské romány a fantasy až po thrillery? Chcete se podílet na přípravě knih, které osloví široké čtenářské publikum? knižní redaktor/ka pro původní českou tvorbu : rádi objevujete nové české hlasy a víte, co všechno je potřeba, aby se z dobrého rukopisu stala úspěšná kniha? Chcete stát u zrodu titulů českých autorů – od čtivé beletrie po populárně naučnou literaturu? Nástup ihned nebo dle dohody. Sdílet Zdroj https://www.euromedia.cz/ Všechny Práce",
       "url": "https://www.culturenet.cz/prace/euromedia-group-dva-konkurzy-knizni-redaktori-ky/"
+    },
+    {
+      "id": "9c829c8ce43db8",
+      "category": "text",
+      "location": "prague",
+      "title": "Divadlo Imperia - konkurz (muzikály)",
+      "company": "viz inzerát",
+      "place": "Praha",
+      "employment": "Úvazek neuveden",
+      "salary": "neuvedeno",
+      "date": "publikováno 9. 12. 2026",
+      "source": "culturenet.cz",
+      "tags": [
+        [
+          "Knihy a text",
+          ""
+        ]
+      ],
+      "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
+      "description": "Nově vzniklá stálá pražská divadelní scéna rozšiřuje do svého obsazení nové tváře do muzikálů. Sdílet Divadlo Imperia rozšiřuje svůj herecký a muzikálový soubor a hledá nové talentované interprety pro stávající i nově připravované inscenace. Do našeho repertoáru připravujeme rodinné i hudebně-divadelní projekty, mezi které patří například Popelka, Kniha džunglí, Alenka v říši divů, Vánoční loupež a připravovaná Malá mořská víla. Hledáme především: Muzikálové herce a herečky Zpěváky a zpěvačky Tanečníky a tanečnice Všestranné muzikálové interprety Nabízíme možnost spolupráce na současných i nových divadelních projektech a příležitost stát se součástí rozvíjející se divadelní scény. Termín konkurzu: 18. ledna 2027 Místo konání a podrobné informace obdrží přihlášení uchazeči. Online registrace Sdílet Kontakt [email protected] Zdroj Divadlo Imperia, www.divadloimperia.cz Všechny Práce",
+      "url": "https://www.culturenet.cz/prace/divadlo-imperia-konkurz-muzikaly/"
     },
     {
       "id": "d58e28fd8f91ce",
@@ -169,7 +190,7 @@
       "id": "560790a3620c93",
       "category": "admin",
       "location": "prague",
-      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy - Další info ZDE",
+      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy * Více informací ZDE",
       "company": "viz inzerát",
       "place": "Praha",
       "employment": "Brigáda / DPP nebo DPČ",
