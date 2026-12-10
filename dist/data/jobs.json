@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T12:31:13.922935+00:00",
+  "checked_at": "2026-12-10T12:46:04.448748+00:00",
   "checked_display": "10. prosince 2026",
   "jobs": [
     {
@@ -166,10 +166,35 @@
       "url": "https://www.izus.cz/portal_prace/?id_nabidky_prace=1255"
     },
     {
+      "id": "525fb168c0beee",
+      "category": "ozp",
+      "location": "prague",
+      "title": "Dohoda o pracovní činnosti – administrativní pracovník v odd. správního archivu a spisové služby v Ministerstvo zemědělství Praha, Volnámíst",
+      "company": "viz inzerát",
+      "place": "Praha",
+      "employment": "Brigáda / DPP nebo DPČ",
+      "salary": "neuvedeno",
+      "date": "ověřeno dnes",
+      "source": "volnamista.cz",
+      "tags": [
+        [
+          "Knihy a text",
+          "ozp"
+        ],
+        [
+          "Ke zvážení",
+          "warn"
+        ]
+      ],
+      "why": "Může být zajímavá, ale před reakcí zvažte: brigáda nebo kratší úvazek.",
+      "description": "Dohoda o pracovní činnosti – administrativní pracovník v odd. správního archivu a spisové služby Oddělení správního archivu a spisové služby hledá posilu do svého týmu: Co u nás budete dělat? Kontrola úplnosti vyřízených a uzavřených spisů předávaných do spisovny/správního archivu Ministerstva zemědělství. Podílení se na přípravě a provádění skartačního řízení. Součinnost při příjmu a odesílání dokumentů Ministerstva zemědělství. Co musíte znát, mít a umět? Střední vzdělání s maturitní zkouškou (možnost udělení výjimky pro uchazeče, který nedosáhl stanoveného vzdělání, má-li v předmětné činnosti praxi). Výhodou jsou zkušenosti s prací v elektronickém systému spisové služby u veřejnoprávního původce a ve spisovně, ve správním archivu nebo v podatelně. Znalost práce na PC, zejména s MS Office a internetem. Pečlivost, zodpovědnost a spolehlivost. Co Vám nabízíme práce na dobu určitou do 31.",
+      "url": "https://www.volnamista.cz/nabidka-prace/dohoda-o-pracovni-cinnosti-administrativni-pracovnik-v-odd-spravniho-archivu-a-spisove-sluzby/211596590"
+    },
+    {
       "id": "560790a3620c93",
       "category": "admin",
       "location": "prague",
-      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy * Další info ZDE",
+      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy + Další info ZDE",
       "company": "viz inzerát",
       "place": "Praha",
       "employment": "Brigáda / DPP nebo DPČ",
