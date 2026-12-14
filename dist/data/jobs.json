@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-14T08:15:58.844336+00:00",
+  "checked_at": "2026-12-14T08:31:19.696899+00:00",
   "checked_display": "14. prosince 2026",
   "jobs": [
     {
@@ -214,6 +214,31 @@
       "why": "Může být zajímavá, ale před reakcí zvažte: angličtina; brigáda nebo kratší úvazek.",
       "description": "Brigáda v muzeu v centru Prahy Buď tím, kdo návštěvníkům otevře dveře za poznáním! Víš, co udělá návštěvu muzea ještě příjemnější? Milé přivítání a někdo, kdo ochotně poradí. Právě takového člověka hledáme! Baví tě komunikace s lidmi, domluvíš se anglicky a láká tě práce v zajímavém prostředí přímo v centru Prahy? Budeš pomáhat návštěvníkům z Česka i celého světa a využiješ angličtinu v praxi. {'@type': 'Place', 'address': {'@type': 'PostalAddress', 'addressCountry': 'CS', 'addressLocality': 'Říčany okres Praha-východ', 'addressRegion': 'Středočeský kraj'}}",
       "url": "https://www.dobraprace.cz/2033488-brigada-v-muzeu-v-centru-prahy.html"
+    },
+    {
+      "id": "560790a3620c93",
+      "category": "admin",
+      "location": "prague",
+      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy",
+      "company": "viz inzerát",
+      "place": "Praha",
+      "employment": "Brigáda / DPP nebo DPČ",
+      "salary": "neuvedeno",
+      "date": "ověřeno dnes",
+      "source": "dobraprace.cz",
+      "tags": [
+        [
+          "Archivace a evidence",
+          ""
+        ],
+        [
+          "Ke zvážení",
+          "warn"
+        ]
+      ],
+      "why": "Může být zajímavá, ale před reakcí zvažte: angličtina; brigáda nebo kratší úvazek.",
+      "description": "Brigáda v muzeu v centru Prahy Buď tím, kdo návštěvníkům otevře dveře za poznáním! Víš, co udělá návštěvu muzea ještě příjemnější? Milé přivítání a někdo, kdo ochotně poradí. Právě takového člověka hledáme! Baví tě komunikace s lidmi, domluvíš se anglicky a láká tě práce v zajímavém prostředí přímo v centru Prahy? Budeš pomáhat návštěvníkům z Česka i celého světa a využiješ angličtinu v praxi. {'@type': 'Place', 'address': {'@type': 'PostalAddress', 'addressCountry': 'CS', 'addressLocality': 'Praha', 'addressRegion': 'Praha'}}",
+      "url": "https://www.dobraprace.cz/2025658-specialista-pro-komunikaci-s-navstevniky-muzea-praha-1.html"
     }
   ]
 }
