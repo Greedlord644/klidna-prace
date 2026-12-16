@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T08:02:27.826615+00:00",
+  "checked_at": "2026-12-16T08:15:59.121306+00:00",
   "checked_display": "16. prosince 2026",
   "jobs": [
     {
@@ -22,6 +22,27 @@
       "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
       "description": "Národní filmový archiv, klíčová instituce v oblasti ochrany a zpřístupnění českého filmového dědictví, hledá do Knihovny NFA systémového knihovníka nebo systémovou knihovnici. Knihovna NFA je specializovaná knihovna zaměřená na film a audiovizi. Sdílet Knihovna Národního filmového archivu · úvazek 0,5 · Praha 1 · nástup 1. 2. 2027 Nová kolegyně nebo nový kolega se bude starat o technologickou stránku knihovny: knihovní systém ARL, Digitální knihovnu NFA postavenou na systému Kramerius a elektronické informační zdroje. Co budete mít na starost správa dat a administrace knihovního systému Advanced Rapid Library (ARL) administrace systému Kramerius, na kterém běží Digitální knihovna NFA, včetně upgradů správa a aktualizace obsahu a metadat Digitální knihovny NFA správa elektronických informačních zdrojů (EIZ) spolupráce s IT oddělením NFA a s dodavatelem systému ARL technická a informační p",
       "url": "https://www.culturenet.cz/prace/narodni-filmovy-archiv-konkurz-systemovy-knihovnik-ce/"
+    },
+    {
+      "id": "6b17412687f523",
+      "category": "text",
+      "location": "prague",
+      "title": "Euromedia Group - dva konkurzy (knižní redaktoři/ky)",
+      "company": "viz inzerát",
+      "place": "Praha",
+      "employment": "Úvazek neuveden",
+      "salary": "neuvedeno",
+      "date": "publikováno 27. 11. 2026",
+      "source": "culturenet.cz",
+      "tags": [
+        [
+          "Psaní, redakce a korektury",
+          ""
+        ]
+      ],
+      "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
+      "description": "Euromedia Group (EMG) je největším hráčem na českém knižním trhu. Aktuálěn hledá dva knižní redaktory/ky. Sdílet Podrobnosti knižní redaktor/ka pro překladovou beletrii : milujete příběhy, které čtenáře nepustí – od romancí přes společenské romány a fantasy až po thrillery? Chcete se podílet na přípravě knih, které osloví široké čtenářské publikum? knižní redaktor/ka pro původní českou tvorbu : rádi objevujete nové české hlasy a víte, co všechno je potřeba, aby se z dobrého rukopisu stala úspěšná kniha? Chcete stát u zrodu titulů českých autorů – od čtivé beletrie po populárně naučnou literaturu? Nástup ihned nebo dle dohody. Sdílet Zdroj https://www.euromedia.cz/ Všechny Práce",
+      "url": "https://www.culturenet.cz/prace/euromedia-group-dva-konkurzy-knizni-redaktori-ky/"
     },
     {
       "id": "348b1d9d6a14b5",
@@ -169,7 +190,7 @@
       "id": "fae891b061f16b",
       "category": "admin",
       "location": "near",
-      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy - Další info ZDE",
+      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy + Další info ZDE",
       "company": "viz inzerát",
       "place": "Babice a okolí",
       "employment": "Brigáda / DPP nebo DPČ",
@@ -194,7 +215,7 @@
       "id": "560790a3620c93",
       "category": "admin",
       "location": "prague",
-      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy - Další info ZDE",
+      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy",
       "company": "viz inzerát",
       "place": "Praha",
       "employment": "Brigáda / DPP nebo DPČ",
