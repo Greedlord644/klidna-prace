@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T10:16:02.173685+00:00",
+  "checked_at": "2026-12-16T10:31:17.265294+00:00",
   "checked_display": "16. prosince 2026",
   "jobs": [
     {
@@ -64,6 +64,27 @@
       "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
       "description": "Národní filmový archiv, klíčová instituce v oblasti ochrany a zpřístupňování českého filmového dědictví, hledá do IT oddělení systémového administrátora nebo systémovou administrátorku. Dokážete spolehlivě pečovat o správný chod linuxových systémů IT oddělení, virtualizaci oVirt a zálohovací systém? Sdílet IT oddělení Národního filmového archivu · úvazek 0,5 · Praha 4 · nástup dle dohody Pozice se hodí pro čerstvé absolventy a absolventky IT oborů, kteří chtějí získat praxi na rozsáhlé infrastruktuře pod vedením zkušených kolegů. Uvítáme ale i zkušené správce se zkušenostmi, kteří chtějí část svého času věnovat smysluplné práci pro sbírkovou instituci. Co budete mít na starost správa linuxových serverů na platformě RHEL: instalace, aktualizace, zabezpečení a monitoring provoz virtualizační platformy oVirt a virtuálních serverů provoz kontejnerových služeb (Kubernetes, Podman/Docker) zálo",
       "url": "https://www.culturenet.cz/prace/narodni-filmovy-archiv-konkurz-systemovy-administrator-ka/"
+    },
+    {
+      "id": "7c28821a8e2c6d",
+      "category": "text",
+      "location": "remote",
+      "title": "Specialista/ka zákaznické podpory Palmknihy  (zástup za MD) v Albatros Media, a.s. Praha, Volnámísta.cz",
+      "company": "viz inzerát",
+      "place": "Práce na dálku",
+      "employment": "Plný úvazek",
+      "salary": "neuvedeno",
+      "date": "ověřeno dnes",
+      "source": "volnamista.cz",
+      "tags": [
+        [
+          "Knihy a text",
+          ""
+        ]
+      ],
+      "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
+      "description": "Specialista/ka zákaznické podpory Palmknihy (zástup za MD) Typ smlouvy: Pracovní smlouva Typ práce: Práce na plný úvazek Vzdělání: Středoškolské nebo odborné vyučení s maturitou Místo výkonu práce: Praha Popis pozice Baví tě knihy, svět online služeb a komunikace s lidmi? Umíš si poradit s počítačem i mobilem a máš radost, když se ti podaří vyřešit problém, se kterým si někdo nevěděl rady? Pak možná hledáme právě tebe. Do týmu Palmknih hledáme novou kolegyni nebo kolegu, který bude pomáhat našim zákazníkům a uživatelům s tím, co je zrovna potřeba. Od objednávky tištěné knihy přes stažení e-knihy až po fungování aplikace nebo eVýpůjčky z knihovny. Palmknihy propojují svět knih a moderních technologií. Nabízíme tištěné knihy, e-knihy i audioknihy, máme vlastní mobilní aplikaci a spolupracujeme s knihovnami na službě eVýpůjček. A protože za každou objednávkou, staženou knihou nebo výpůjčkou",
+      "url": "https://www.volnamista.cz/nabidka-prace/specialistaka-zakaznicke-podpory-palmknihy-zastup-za-md/211620650"
     },
     {
       "id": "9c829c8ce43db8",
@@ -190,7 +211,7 @@
       "id": "fae891b061f16b",
       "category": "admin",
       "location": "near",
-      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy + Více informací ZDE",
+      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy * Více info ZDE",
       "company": "viz inzerát",
       "place": "Babice a okolí",
       "employment": "Brigáda / DPP nebo DPČ",
@@ -215,7 +236,7 @@
       "id": "560790a3620c93",
       "category": "admin",
       "location": "prague",
-      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy",
+      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy - Informace ZDE",
       "company": "viz inzerát",
       "place": "Praha",
       "employment": "Brigáda / DPP nebo DPČ",
