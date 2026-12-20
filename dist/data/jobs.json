@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T14:39:33.467156+00:00",
+  "checked_at": "2026-12-20T14:46:03.738528+00:00",
   "checked_display": "20. prosince 2026",
   "jobs": [
     {
@@ -64,27 +64,6 @@
       "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
       "description": "Národní filmový archiv, klíčová instituce v oblasti ochrany a zpřístupňování českého filmového dědictví, hledá do IT oddělení systémového administrátora nebo systémovou administrátorku. Dokážete spolehlivě pečovat o správný chod linuxových systémů IT oddělení, virtualizaci oVirt a zálohovací systém? Sdílet IT oddělení Národního filmového archivu · úvazek 0,5 · Praha 4 · nástup dle dohody Pozice se hodí pro čerstvé absolventy a absolventky IT oborů, kteří chtějí získat praxi na rozsáhlé infrastruktuře pod vedením zkušených kolegů. Uvítáme ale i zkušené správce se zkušenostmi, kteří chtějí část svého času věnovat smysluplné práci pro sbírkovou instituci. Co budete mít na starost správa linuxových serverů na platformě RHEL: instalace, aktualizace, zabezpečení a monitoring provoz virtualizační platformy oVirt a virtuálních serverů provoz kontejnerových služeb (Kubernetes, Podman/Docker) zálo",
       "url": "https://www.culturenet.cz/prace/narodni-filmovy-archiv-konkurz-systemovy-administrator-ka/"
-    },
-    {
-      "id": "9c829c8ce43db8",
-      "category": "text",
-      "location": "prague",
-      "title": "Divadlo Imperia - konkurz (muzikály)",
-      "company": "viz inzerát",
-      "place": "Praha",
-      "employment": "Úvazek neuveden",
-      "salary": "neuvedeno",
-      "date": "publikováno 9. 12. 2026",
-      "source": "culturenet.cz",
-      "tags": [
-        [
-          "Knihy a text",
-          ""
-        ]
-      ],
-      "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
-      "description": "Nově vzniklá stálá pražská divadelní scéna rozšiřuje do svého obsazení nové tváře do muzikálů. Sdílet Divadlo Imperia rozšiřuje svůj herecký a muzikálový soubor a hledá nové talentované interprety pro stávající i nově připravované inscenace. Do našeho repertoáru připravujeme rodinné i hudebně-divadelní projekty, mezi které patří například Popelka, Kniha džunglí, Alenka v říši divů, Vánoční loupež a připravovaná Malá mořská víla. Hledáme především: Muzikálové herce a herečky Zpěváky a zpěvačky Tanečníky a tanečnice Všestranné muzikálové interprety Nabízíme možnost spolupráce na současných i nových divadelních projektech a příležitost stát se součástí rozvíjející se divadelní scény. Termín konkurzu: 18. ledna 2027 Místo konání a podrobné informace obdrží přihlášení uchazeči. Online registrace Sdílet Kontakt [email protected] Zdroj Divadlo Imperia, www.divadloimperia.cz Všechny Práce",
-      "url": "https://www.culturenet.cz/prace/divadlo-imperia-konkurz-muzikaly/"
     },
     {
       "id": "1ac4ee2abe4475",
