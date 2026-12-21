@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T01:46:09.869583+00:00",
+  "checked_at": "2026-12-21T02:02:01.910878+00:00",
   "checked_display": "21. prosince 2026",
   "jobs": [
     {
@@ -64,31 +64,6 @@
       "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
       "description": "Národní filmový archiv, klíčová instituce v oblasti ochrany a zpřístupňování českého filmového dědictví, hledá do IT oddělení systémového administrátora nebo systémovou administrátorku. Dokážete spolehlivě pečovat o správný chod linuxových systémů IT oddělení, virtualizaci oVirt a zálohovací systém? Sdílet IT oddělení Národního filmového archivu · úvazek 0,5 · Praha 4 · nástup dle dohody Pozice se hodí pro čerstvé absolventy a absolventky IT oborů, kteří chtějí získat praxi na rozsáhlé infrastruktuře pod vedením zkušených kolegů. Uvítáme ale i zkušené správce se zkušenostmi, kteří chtějí část svého času věnovat smysluplné práci pro sbírkovou instituci. Co budete mít na starost správa linuxových serverů na platformě RHEL: instalace, aktualizace, zabezpečení a monitoring provoz virtualizační platformy oVirt a virtuálních serverů provoz kontejnerových služeb (Kubernetes, Podman/Docker) zálo",
       "url": "https://www.culturenet.cz/prace/narodni-filmovy-archiv-konkurz-systemovy-administrator-ka/"
-    },
-    {
-      "id": "1ac4ee2abe4475",
-      "category": "text",
-      "location": "prague",
-      "title": "Brigáda v Knihobotu - Hostivař",
-      "company": "viz inzerát",
-      "place": "Praha",
-      "employment": "Brigáda / DPP nebo DPČ",
-      "salary": "180 - 210 Kč/hodinu",
-      "date": "ověřeno dnes",
-      "source": "jobs.recruitis.io",
-      "tags": [
-        [
-          "Knihy a text",
-          ""
-        ],
-        [
-          "Ke zvážení",
-          "warn"
-        ]
-      ],
-      "why": "Může být zajímavá, ale před reakcí zvažte: směny nebo noční provoz; brigáda nebo kratší úvazek; lehčí manuální práce nebo výkonové normy.",
-      "description": "Brigáda v Knihobotu - Hostivař zpět na výpis Praha 15, CZ Logistika a zásobování Skladník Brigáda Základní 180 - 210 Kč/hodinu Hledáme brigádníky do našeho skladu v Hostivaři. Budeš zařazovat knihy do regálů, chystat a balit objednávky nebo knihy fotit a hodnotit jejich stav. Zkušenosti nepotřebuješ, všechno tě naučíme. Co nabízíme: 180-210 Kč/h. Základ je 180 Kč/h, k tomu výkonnostní bonus až 20 Kč/h a za focení dalších 10 Kč/h. Měříme rychlost a kvalitu, takže ti nejlepší si vydělají nejvíc. Směny si vybíráš sám/sama v aplikaci, Po-Ne mezi 6 a 22 hodinou. Hlavní směny jsou 8-12, 12-16 a 16-20, mezi nimi můžeš chodit i na dvouhodinovky. Smlouva na DPP, až 60 hodin měsíčně, výplata jednou měsíčně na účet. Placená dovolená po 80 odpracovaných hodinách. 20% sleva na knihy a VIP tarif, když u nás knihy prodáváš. Vlastní hudba ve sluchátku při práci. Hodíš se k nám, pokud: chceš u nás zůstat",
-      "url": "https://jobs.recruitis.io/knihobot/458172-brigada-v-knihobotu-hostivar"
     },
     {
       "id": "bae918bfe2b967",
