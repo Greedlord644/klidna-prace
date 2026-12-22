@@ -1,7 +1,70 @@
 {
-  "checked_at": "2026-12-22T22:32:09.742808+00:00",
+  "checked_at": "2026-12-22T22:46:24.725021+00:00",
   "checked_display": "22. prosince 2026",
   "jobs": [
+    {
+      "id": "9dc6aae9cc1464",
+      "category": "text",
+      "location": "remote",
+      "title": "Národní filmový archiv - konkurz (systémový knihovník/ce)",
+      "company": "viz inzerát",
+      "place": "Práce na dálku",
+      "employment": "Úvazek neuveden",
+      "salary": "neuvedeno",
+      "date": "publikováno 15. 12. 2026",
+      "source": "culturenet.cz",
+      "tags": [
+        [
+          "Knihy a text",
+          ""
+        ]
+      ],
+      "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
+      "description": "Národní filmový archiv, klíčová instituce v oblasti ochrany a zpřístupnění českého filmového dědictví, hledá do Knihovny NFA systémového knihovníka nebo systémovou knihovnici. Knihovna NFA je specializovaná knihovna zaměřená na film a audiovizi. Sdílet Knihovna Národního filmového archivu · úvazek 0,5 · Praha 1 · nástup 1. 2. 2027 Nová kolegyně nebo nový kolega se bude starat o technologickou stránku knihovny: knihovní systém ARL, Digitální knihovnu NFA postavenou na systému Kramerius a elektronické informační zdroje. Co budete mít na starost správa dat a administrace knihovního systému Advanced Rapid Library (ARL) administrace systému Kramerius, na kterém běží Digitální knihovna NFA, včetně upgradů správa a aktualizace obsahu a metadat Digitální knihovny NFA správa elektronických informačních zdrojů (EIZ) spolupráce s IT oddělením NFA a s dodavatelem systému ARL technická a informační p",
+      "url": "https://www.culturenet.cz/prace/narodni-filmovy-archiv-konkurz-systemovy-knihovnik-ce/"
+    },
+    {
+      "id": "6b17412687f523",
+      "category": "text",
+      "location": "prague",
+      "title": "Euromedia Group - dva konkurzy (knižní redaktoři/ky)",
+      "company": "viz inzerát",
+      "place": "Praha",
+      "employment": "Úvazek neuveden",
+      "salary": "neuvedeno",
+      "date": "publikováno 27. 11. 2026",
+      "source": "culturenet.cz",
+      "tags": [
+        [
+          "Psaní, redakce a korektury",
+          ""
+        ]
+      ],
+      "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
+      "description": "Euromedia Group (EMG) je největším hráčem na českém knižním trhu. Aktuálěn hledá dva knižní redaktory/ky. Sdílet Podrobnosti knižní redaktor/ka pro překladovou beletrii : milujete příběhy, které čtenáře nepustí – od romancí přes společenské romány a fantasy až po thrillery? Chcete se podílet na přípravě knih, které osloví široké čtenářské publikum? knižní redaktor/ka pro původní českou tvorbu : rádi objevujete nové české hlasy a víte, co všechno je potřeba, aby se z dobrého rukopisu stala úspěšná kniha? Chcete stát u zrodu titulů českých autorů – od čtivé beletrie po populárně naučnou literaturu? Nástup ihned nebo dle dohody. Sdílet Zdroj https://www.euromedia.cz/ Všechny Práce",
+      "url": "https://www.culturenet.cz/prace/euromedia-group-dva-konkurzy-knizni-redaktori-ky/"
+    },
+    {
+      "id": "348b1d9d6a14b5",
+      "category": "text",
+      "location": "remote",
+      "title": "Národní filmový archiv - konkurz (systémový administrátor/ka)",
+      "company": "viz inzerát",
+      "place": "Práce na dálku",
+      "employment": "Úvazek neuveden",
+      "salary": "neuvedeno",
+      "date": "publikováno 15. 12. 2026",
+      "source": "culturenet.cz",
+      "tags": [
+        [
+          "Knihy a text",
+          ""
+        ]
+      ],
+      "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
+      "description": "Národní filmový archiv, klíčová instituce v oblasti ochrany a zpřístupňování českého filmového dědictví, hledá do IT oddělení systémového administrátora nebo systémovou administrátorku. Dokážete spolehlivě pečovat o správný chod linuxových systémů IT oddělení, virtualizaci oVirt a zálohovací systém? Sdílet IT oddělení Národního filmového archivu · úvazek 0,5 · Praha 4 · nástup dle dohody Pozice se hodí pro čerstvé absolventy a absolventky IT oborů, kteří chtějí získat praxi na rozsáhlé infrastruktuře pod vedením zkušených kolegů. Uvítáme ale i zkušené správce se zkušenostmi, kteří chtějí část svého času věnovat smysluplné práci pro sbírkovou instituci. Co budete mít na starost správa linuxových serverů na platformě RHEL: instalace, aktualizace, zabezpečení a monitoring provoz virtualizační platformy oVirt a virtuálních serverů provoz kontejnerových služeb (Kubernetes, Podman/Docker) zálo",
+      "url": "https://www.culturenet.cz/prace/narodni-filmovy-archiv-konkurz-systemovy-administrator-ka/"
+    },
     {
       "id": "1ac4ee2abe4475",
       "category": "text",
@@ -26,6 +89,27 @@
       "why": "Může být zajímavá, ale před reakcí zvažte: směny nebo noční provoz; brigáda nebo kratší úvazek; lehčí manuální práce nebo výkonové normy.",
       "description": "Brigáda v Knihobotu - Hostivař zpět na výpis Praha 15, CZ Logistika a zásobování Skladník Brigáda Základní 180 - 210 Kč/hodinu Hledáme brigádníky do našeho skladu v Hostivaři. Budeš zařazovat knihy do regálů, chystat a balit objednávky nebo knihy fotit a hodnotit jejich stav. Zkušenosti nepotřebuješ, všechno tě naučíme. Co nabízíme: 180-210 Kč/h. Základ je 180 Kč/h, k tomu výkonnostní bonus až 20 Kč/h a za focení dalších 10 Kč/h. Měříme rychlost a kvalitu, takže ti nejlepší si vydělají nejvíc. Směny si vybíráš sám/sama v aplikaci, Po-Ne mezi 6 a 22 hodinou. Hlavní směny jsou 8-12, 12-16 a 16-20, mezi nimi můžeš chodit i na dvouhodinovky. Smlouva na DPP, až 60 hodin měsíčně, výplata jednou měsíčně na účet. Placená dovolená po 80 odpracovaných hodinách. 20% sleva na knihy a VIP tarif, když u nás knihy prodáváš. Vlastní hudba ve sluchátku při práci. Hodíš se k nám, pokud: chceš u nás zůstat",
       "url": "https://jobs.recruitis.io/knihobot/458172-brigada-v-knihobotu-hostivar"
+    },
+    {
+      "id": "7de6072c888cb5",
+      "category": "ozp",
+      "location": "remote",
+      "title": "Muzeum Prahy - konkurz (AI vývojář/ka)",
+      "company": "viz inzerát",
+      "place": "Práce na dálku",
+      "employment": "Plný úvazek",
+      "salary": "neuvedeno",
+      "date": "publikováno 21. 12. 2026",
+      "source": "culturenet.cz",
+      "tags": [
+        [
+          "Vhodné pro OZP",
+          "ozp"
+        ]
+      ],
+      "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
+      "description": "Hledáme programátora/vývojáře, klidně hned po škole. Jedná se o různorodou a kreativní práci v kultuře JINAK. Nejsme klasické muzeum – pracujeme na inovacích, mluvíme s lidmi a věci uvádíme rychle do praxe. Sdílet Náplň práce automatizace vnitřních procesů AI pro archeologický výzkum vývoj a údržba open source AI chatbota s citacemi pomoc pro tvůrce a studenty při vývoji aplikací pro imerzní sál (videoprojekce na zem a dvě stěny + prostorový zvuk 12.4) školení Jsme nezisková organizace placená magistrátem. Plat cca 40–50 tisíc Kč hrubého , HPP na rok s možností prodloužit na neurčito. V rámci práce máme i rozpočet na vaše školení, jezdíme na Ars Electronica festival, pořádáme a také se účastníme konferencí v oboru. Po zkušební době možnost práce z domova dva dny v týdnu. Místo výkonu práce: Kožná 1, Praha 1 (kancelář minutu od Staroměstského náměstí) Vaše schopnosti: základní porozumění ",
+      "url": "https://www.culturenet.cz/prace/muzeum-prahy-konkurz-vyvojar-ka-v-ai-odd/"
     },
     {
       "id": "bae918bfe2b967",
@@ -131,7 +215,7 @@
       "id": "a6d1cf04bb6f15",
       "category": "admin",
       "location": "prague",
-      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy - Více informací ZDE",
+      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy",
       "company": "viz inzerát",
       "place": "Praha",
       "employment": "Brigáda / DPP nebo DPČ",
