@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-23T09:01:44.677181+00:00",
+  "checked_at": "2026-12-23T09:16:08.101891+00:00",
   "checked_display": "23. prosince 2026",
   "jobs": [
     {
@@ -215,7 +215,7 @@
       "id": "a6d1cf04bb6f15",
       "category": "admin",
       "location": "prague",
-      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy - Další info ZDE",
+      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy + Více info ZDE",
       "company": "viz inzerát",
       "place": "Praha",
       "employment": "Brigáda / DPP nebo DPČ",
@@ -235,6 +235,31 @@
       "why": "Může být zajímavá, ale před reakcí zvažte: angličtina; brigáda nebo kratší úvazek.",
       "description": "Brigáda v muzeu v centru Prahy Buď tím, kdo návštěvníkům otevře dveře za poznáním! Víš, co udělá návštěvu muzea ještě příjemnější? Milé přivítání a někdo, kdo ochotně poradí. Právě takového člověka hledáme! Baví tě komunikace s lidmi, domluvíš se anglicky a láká tě práce v zajímavém prostředí přímo v centru Prahy? Budeš pomáhat návštěvníkům z Česka i celého světa a využiješ angličtinu v praxi. {'@type': 'Place', 'address': {'@type': 'PostalAddress', 'addressCountry': 'CS', 'addressLocality': 'Praha', 'addressRegion': 'Praha'}}",
       "url": "https://www.dobraprace.cz/2036917-specialista-pro-komunikaci-s-navstevniky-muzea-praha-1.html"
+    },
+    {
+      "id": "beca45d05f393b",
+      "category": "admin",
+      "location": "prague",
+      "title": "Dobrá práce: Asistent/ka zážitkové expozice v muzeu, Praha 1 * Více info ZDE",
+      "company": "viz inzerát",
+      "place": "Praha",
+      "employment": "Brigáda / DPP nebo DPČ",
+      "salary": "neuvedeno",
+      "date": "ověřeno dnes",
+      "source": "dobraprace.cz",
+      "tags": [
+        [
+          "Archivace a evidence",
+          ""
+        ],
+        [
+          "Ke zvážení",
+          "warn"
+        ]
+      ],
+      "why": "Může být zajímavá, ale před reakcí zvažte: angličtina; brigáda nebo kratší úvazek.",
+      "description": "Asistent/ka zážitkové expozice v muzeu, Praha 1 Baví tě komunikace s lidmi, domluvíš se anglicky a hledáš brigádu v zajímavém prostředí? Přidej se k nám do interaktivní expozice muzea v centru Prahy! Návštěvníci tu nebudou jen procházet kolem exponátů, ale budou objevovat, zkoušet a zapojovat se do různých aktivit. A ty jim budeš při tom parťákem! {'@type': 'Place', 'address': {'@type': 'PostalAddress', 'addressCountry': 'CS', 'addressLocality': 'Praha', 'addressRegion': 'Praha'}}",
+      "url": "https://www.dobraprace.cz/2037028-asistent-ka-zazitkove-expozice-v-muzeu-praha-1.html"
     }
   ]
 }
