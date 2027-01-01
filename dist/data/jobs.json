@@ -1,28 +1,7 @@
 {
-  "checked_at": "2027-01-01T13:01:30.384923+00:00",
+  "checked_at": "2027-01-01T13:16:16.808697+00:00",
   "checked_display": "1. ledna 2027",
   "jobs": [
-    {
-      "id": "9dc6aae9cc1464",
-      "category": "text",
-      "location": "remote",
-      "title": "Národní filmový archiv - konkurz (systémový knihovník/ce)",
-      "company": "viz inzerát",
-      "place": "Práce na dálku",
-      "employment": "Úvazek neuveden",
-      "salary": "neuvedeno",
-      "date": "publikováno 15. 12. 2026",
-      "source": "culturenet.cz",
-      "tags": [
-        [
-          "Knihy a text",
-          ""
-        ]
-      ],
-      "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
-      "description": "Národní filmový archiv, klíčová instituce v oblasti ochrany a zpřístupnění českého filmového dědictví, hledá do Knihovny NFA systémového knihovníka nebo systémovou knihovnici. Knihovna NFA je specializovaná knihovna zaměřená na film a audiovizi. Sdílet Knihovna Národního filmového archivu · úvazek 0,5 · Praha 1 · nástup 1. 2. 2027 Nová kolegyně nebo nový kolega se bude starat o technologickou stránku knihovny: knihovní systém ARL, Digitální knihovnu NFA postavenou na systému Kramerius a elektronické informační zdroje. Co budete mít na starost správa dat a administrace knihovního systému Advanced Rapid Library (ARL) administrace systému Kramerius, na kterém běží Digitální knihovna NFA, včetně upgradů správa a aktualizace obsahu a metadat Digitální knihovny NFA správa elektronických informačních zdrojů (EIZ) spolupráce s IT oddělením NFA a s dodavatelem systému ARL technická a informační p",
-      "url": "https://www.culturenet.cz/prace/narodni-filmovy-archiv-konkurz-systemovy-knihovnik-ce/"
-    },
     {
       "id": "6b17412687f523",
       "category": "text",
@@ -66,25 +45,25 @@
       "url": "https://www.culturenet.cz/prace/narodni-filmovy-archiv-konkurz-systemovy-administrator-ka/"
     },
     {
-      "id": "7de6072c888cb5",
-      "category": "ozp",
-      "location": "remote",
-      "title": "Muzeum Prahy - konkurz (AI vývojář/ka)",
+      "id": "35fe4357816104",
+      "category": "admin",
+      "location": "prague",
+      "title": "Galerie Signal Space – konkurz (kustod/ka)",
       "company": "viz inzerát",
-      "place": "Práce na dálku",
-      "employment": "Plný úvazek",
+      "place": "Praha",
+      "employment": "Brigáda / DPP nebo DPČ",
       "salary": "neuvedeno",
-      "date": "publikováno 21. 12. 2026",
+      "date": "publikováno 1. 1. 2027",
       "source": "culturenet.cz",
       "tags": [
         [
-          "Vhodné pro OZP",
-          "ozp"
+          "Archivace a evidence",
+          ""
         ]
       ],
       "why": "Nabídka prošla filtrem kvalifikace, komunikace a zátěžových požadavků.",
-      "description": "Hledáme programátora/vývojáře, klidně hned po škole. Jedná se o různorodou a kreativní práci v kultuře JINAK. Nejsme klasické muzeum – pracujeme na inovacích, mluvíme s lidmi a věci uvádíme rychle do praxe. Sdílet Náplň práce automatizace vnitřních procesů AI pro archeologický výzkum vývoj a údržba open source AI chatbota s citacemi pomoc pro tvůrce a studenty při vývoji aplikací pro imerzní sál (videoprojekce na zem a dvě stěny + prostorový zvuk 12.4) školení Jsme nezisková organizace placená magistrátem. Plat cca 40–50 tisíc Kč hrubého , HPP na rok s možností prodloužit na neurčito. V rámci práce máme i rozpočet na vaše školení, jezdíme na Ars Electronica festival, pořádáme a také se účastníme konferencí v oboru. Po zkušební době možnost práce z domova dva dny v týdnu. Místo výkonu práce: Kožná 1, Praha 1 (kancelář minutu od Staroměstského náměstí) Vaše schopnosti: základní porozumění ",
-      "url": "https://www.culturenet.cz/prace/muzeum-prahy-konkurz-vyvojar-ka-v-ai-odd/"
+      "description": "Hledáme posily do týmu, které nám pomohou posouvat hranice digitální galerie. Pokud si pod slovem „kustod“ představujete někoho, kdo pouze nečinně dohlíží na prostor, u nás vás čeká přesný opak. Signal Space je o interakci, moderních technologiích a lidech. Sdílet Náplň práce Aktivní komunikace: Nebudete čekat na dotazy. Sami návštěvníky oslovíte, poradíte jim s ovládáním interaktivních stěn nebo vysvětlíte, jak si z výstavy odnést digitální stopu. Sběr zpětné vazby: Zjišťování dojmů návštěvníků je vaším klíčovým úkolem. Ptáte se hostů, co je nadchlo, co pro ně bylo nesrozumitelné a co by zlepšili. Jste přímou spojkou mezi divákem a tvůrčím týmem. Technická podpora: Budete dohlížet na funkčnost instalací. V případě drobné technické chyby zajistíte nápravu, například restartem zařízení. Přívětivý dohled: Dbáte na bezpečnost a dodržování pravidel, ale činíte tak přátelskou formou, nikoliv ",
+      "url": "https://www.culturenet.cz/prace/galerie-signal-space-konkurz-kustod-ka-4/"
     },
     {
       "id": "bae918bfe2b967",
@@ -137,10 +116,35 @@
       "url": "https://www.izus.cz/portal_prace/?id_nabidky_prace=1255"
     },
     {
+      "id": "964b496f6f384f",
+      "category": "admin",
+      "location": "prague",
+      "title": "Designový obchod Space Objects - konkurz (Store Guide)",
+      "company": "viz inzerát",
+      "place": "Praha",
+      "employment": "Brigáda / DPP nebo DPČ",
+      "salary": "neuvedeno",
+      "date": "publikováno 1. 1. 2027",
+      "source": "culturenet.cz",
+      "tags": [
+        [
+          "Archivace a evidence",
+          ""
+        ],
+        [
+          "Ke zvážení",
+          "warn"
+        ]
+      ],
+      "why": "Může být zajímavá, ale před reakcí zvažte: angličtina; směny nebo noční provoz.",
+      "description": "Signal Space je galerie digitálního a imerzního umění v centru Prahy. Otevřeli jsme v říjnu 2025 a teď hledáme posily do Space Objects – našeho designového obchodu, kde najdeš designové předměty, publikace, umělecká díla a dárkové zboží. Za každým produktem stojí příběh a ty ho můžeš předávat dál. Sdílet Co tě čeká Péče o zákazníky: Přívětivě oslovíš návštěvníky, doporučíš jim zboží a pomůžeš s výběrem dárku nebo suvenýru z výstavy. Příběhy produktů: Poznáš původ a tvůrce našeho sortimentu a budeš umět návštěvníky nadchnout. Péče o prodejnu: Obchod je vždy čistý, krásný a plný zboží, průběžně ho doplňuješ a upravuješ. Zpětná vazba: Všímáš si, co návštěvníky zaujalo, a předáváš to týmu. Koho hledáme Někoho, kdo rád komunikuje a baví ho design i umění. Angličtinu na komunikativní úrovni (hodně zahraničních hostů), další jazyk je plus. Spolehlivého a proaktivního člověka, který zvládne i ví",
+      "url": "https://www.culturenet.cz/prace/designovy-obchod-space-objects-konkurz-store-guide/"
+    },
+    {
       "id": "a6d1cf04bb6f15",
       "category": "admin",
       "location": "prague",
-      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy * Více informací ZDE",
+      "title": "Dobrá práce: Brigáda v muzeu v centru Prahy",
       "company": "viz inzerát",
       "place": "Praha",
       "employment": "Brigáda / DPP nebo DPČ",
